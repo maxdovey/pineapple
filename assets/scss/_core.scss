@@ -50,21 +50,17 @@ h3:hover {
 }
 
 p {
-	margin: 0;
+	margin: 0.35rem 0;
 }
 
 a {
 	@include hover(opacity, $animation-speed-fast, $animation-ease-default);
 	color: var(--text-colour);
-	opacity: 0.6;
+	opacity: 1;
 	text-decoration: none;
 
-	.dark-mode & {
-		opacity: 0.85;
-	}
-
 	&:hover {
-		opacity: 1;
+		opacity: 0.6;
 	}
 
 	&.blur {

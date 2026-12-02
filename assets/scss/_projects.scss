@@ -122,10 +122,10 @@
 	}
 
 	article {
-		margin-bottom: 3rem;
+		margin: 2rem 0 3rem;
 
 		@media (min-width: $breakpoint-medium) {
-			float: right;
+			margin-top: 0;
 			width: 47%;
 			position: absolute;
 			right: 0;
@@ -162,6 +162,8 @@
 	}
 
 	h1 {
+		margin-bottom: 2rem;
+
 		a {
 			text-decoration: none;
 		}

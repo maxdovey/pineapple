@@ -14,18 +14,6 @@
 	padding: 3rem 0 1rem;
 }
 
-.content {
-	margin-bottom: 31.24rem;
-	position: relative;
-	top: 0;
-	left: 0;
-	z-index: 1;
-
-	@media (min-width: $breakpoint-medium) {
-		margin-bottom: 23.42rem;
-	}
-}
-
 .intro,
 .projects {
 	padding: 0 0 5rem;
@@ -41,7 +29,7 @@
 
 .footer {
 	background: var(--background-accent-color);
-	padding: 5rem 0;
+	padding: 3rem 0 4rem;
 }
 
 .contact,
