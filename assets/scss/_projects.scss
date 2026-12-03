@@ -115,6 +115,7 @@
 
 	.container {
 		max-width: 100%;
+		padding: 0;
 
 		@media (min-width: $breakpoint-medium) {
 			margin: 21rem 0 0;
@@ -130,6 +131,13 @@
 			position: absolute;
 			right: 0;
 		}
+
+		+ div {
+			// This is a mysterious div
+			// that gets added to the DOM
+			// by the sticky-kit.js
+			pointer-events: none;
+		}
 	}
 
 	aside {		
@@ -142,13 +150,32 @@
 			width: 55%;
 			margin-left: -3rem;
 		}
+
+		.image-alt-tag {
+			@include hover(all, $animation-speed-fast, $animation-ease-default);
+			position: absolute;
+			font-size: 0.9rem;
+			background-color: rgba(255, 255, 255, 0.2);
+			opacity: 0.6;
+			padding: 0.25rem 0.75rem;
+			right: 0.5em;
+			top: 0.5rem;
+		}
+
+		li {
+			&:hover {
+				.image-alt-tag {
+					background-color: rgba(255, 255, 255, 0.6);
+					opacity: 1;
+				}
+			}
+		}
 	}
 
 	.project-meta {
-		margin: 3rem 0 0;
+		margin: 2rem 0 0;
 
 		@media (min-width: $breakpoint-medium) {
-			margin: 5rem 0 0;
 			max-width: 70%;
 		}
 	}
@@ -180,9 +207,15 @@
 	img {
 		width: 100%;
 	}
+
+	.tags,
+	.years {
+		margin-bottom: 1rem;
+	}
 }
 
 .project-navigation {
+	display: none;
 	background: rgba(255, 255, 255, 0.3);
 	padding: 5rem 0;
 

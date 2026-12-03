@@ -26,4 +26,13 @@
 	});
 
 	sr.reveal('.project li');
+
+	// Get project image alt tags;
+	const wrapper = document.querySelector('.project aside');
+	const images = wrapper.querySelectorAll('img');
+	images.forEach(item => {
+		const alt = item.getAttribute('alt');
+		const template = `<span class="image-alt-tag">${alt}</span>`;
+		item.insertAdjacentHTML('beforebegin', template);
+	});
 }(jQuery));

@@ -1,7 +1,12 @@
 <header class="header">
 	<div class="container">
 		<h1 class="logo">
-			<a title="{{ site.author }}" href="{{ site.baseurl | append: "/" }}">{{ site.author }}</a>
+			<a
+				href="{{ site.baseurl | append: "/" }}"
+				title="{{ site.author }}"
+				class="{% if page.url == '/' %}active{% endif %}"
+				{% if page.url == '/' %}aria-current="page"{% endif %}
+			>{{ site.author }}</a>
 		</h1>
 		{% include toggle.html %}
 		<div id="nav-header">

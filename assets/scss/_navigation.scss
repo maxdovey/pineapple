@@ -1,5 +1,13 @@
 $navigation: '.navigation';
 
+.header {
+	a {
+		&.active {
+			opacity: 0.6;
+		}
+	}
+}
+
 #nav-header {
 	@include hover(height, $animation-speed-fast, $animation-ease-default);
 	padding: 0 2rem 0 0;
@@ -27,11 +35,6 @@ $navigation: '.navigation';
 .page-link {
 	padding: 0 1rem 0 0;
 	display: inline;
-
-	&.active {
-		opacity: 0.6;
-	}
-
 }
 
 .logo {

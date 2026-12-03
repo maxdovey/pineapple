@@ -22,20 +22,19 @@
 					</ul>
 				</aside>
 				<article>
-					<span class="h2">Project Title</span>
+					<p class="h2">Project Title</p>
 					<h1>
 						<a href="{{ page.project.url }}" target="_blank" title="{{ page.project.title }}" rel="nofollow">{{ page.project.title }}</a>
 					</h1>
 					<span class="h2">Description</span>
 					{{ page.content }}
 					<div class="project-meta">
-						<span class="h2">Technologies</span>
+						<span class="h2">Themes</span>
 						<p>{{ page.project.tech }}</p>
 						<span class="h2">Press</span>
 						<p><a title="{{ page.agency.title }}" href="{{ page.agency.url }}" target="_blank" rel="nofollow">{{ page.agency.title }}</a></p>
 						<p><a title="{{ page.agency.title2 }}" href="{{ page.agency.url2 }}" target="_blank" rel="nofollow">{{ page.agency.title2 }}</a></p>
-						<span class="h2">Year</span>
-						<p>{{ page.agency.year }}</p>
+						{% include years.html %}
 						{% include page-tags.html %}
 					</ul>
 					</div>

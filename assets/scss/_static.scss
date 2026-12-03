@@ -1,0 +1,12 @@
+.static {
+	[href*="http"] {
+		display: inline-flex;
+
+		&::after {
+			font-family: $font-icon;
+			content: '\f1e1';
+			position: relative;
+			top: -.3rem;
+		}
+	}
+}
