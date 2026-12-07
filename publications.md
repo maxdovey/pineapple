@@ -1,6 +1,6 @@
 ---
 layout: static
-title: publications
+title: Publications
 category: publications
 ---
 

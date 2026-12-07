@@ -3,3 +3,12 @@
 		text-transform: capitalize;
 	}
 }
+
+.tag-items {
+	display: flex;
+
+	li {
+		margin-bottom: 0 !important;
+		margin-right: 0.5rem;
+	}
+}

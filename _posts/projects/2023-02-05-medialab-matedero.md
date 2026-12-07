@@ -2,6 +2,7 @@
 layout: project
 permalink: /:title/
 category: projects
+tags: ["workshop", "practice"]
 
 meta:
   keywords: "Residency exploring rare earth metals"

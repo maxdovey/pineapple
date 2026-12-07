@@ -1,6 +1,6 @@
 ---
 layout: static
-title: cv
+title: CV
 category: cv
 ---
 Click [here](../assets/images/projects/portfollio/MaxD-2019_compressed.pdf) to download portfolio as pdf <br>

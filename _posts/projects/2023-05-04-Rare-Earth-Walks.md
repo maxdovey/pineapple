@@ -2,6 +2,7 @@
 layout: project
 permalink: /:title/
 category: projects
+tags: ["teaching", "performance"]
 
 meta:
   keywords: "Guided expeditions for critical minerals"

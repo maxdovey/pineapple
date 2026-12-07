@@ -3,6 +3,14 @@ layout: posts
 title:  "p2p Web Jam at Agorama"
 date:   2019-01-12 14:00:01 -0600
 tags: ["jam","web"]
+
+meta:
+  keywords: "A participatory event at Agorave"
+
+project:
+  title: "p2p Web Jam at Agorama"
+  logo: "/assets/images/theme/fallback-background.jpg"
+  type: "event"
 ---
 ![LOGO](/assets/images/blog/hex_small.gif)
 <br> <br>
