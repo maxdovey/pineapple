@@ -8,7 +8,7 @@ permalink: /tags/
 
 <body class="tags">
 
-<p>Tag: <span class="tag-name capital-case"></span></p>
+<p class="tag-wrapper hidden">Tag: <span class="tag-name capital-case"></span></p>
 
 <ul class="projects-list">
 {% for tag in sorted_tags %}
