@@ -29,6 +29,10 @@ document.addEventListener('DOMContentLoaded', () => {
         return true;
     });
 
+    /*
+    * From the uniqueElements array find a match for posts 
+    * which include the tagname
+    */
     const filteredElements = () => [...uniqueElements].map(item => {
         const tags = item.querySelectorAll('.tag-items a');
         [...tags].map(subItem => {
@@ -57,7 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
     projectList.replaceChildren();
 
     /* 
-    * If a tag exists in the URL params filter those posts that match the same tag 
+    * If a tag exists in the URL params filter posts that match the same tag 
     */
     if (tagName) {
         // show/hide filtered elemens
@@ -67,4 +71,5 @@ document.addEventListener('DOMContentLoaded', () => {
         updateItemVisibility = true;
         appendItems(uniqueElements);
     }
+
 });
