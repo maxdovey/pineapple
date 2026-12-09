@@ -16,7 +16,7 @@ project:
 agency:
   title: "Futherfield"
   url: "https://treaty.finsburypark.live/"
-  year: "2022"
+  years: ["2020", "2022"]
 
 images:
   - image:

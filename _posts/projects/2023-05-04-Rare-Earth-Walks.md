@@ -17,7 +17,7 @@ project:
 agency:
   title: "Control Shift Festival"
   url: "https://www.control-shift.network/artwork.html?artwork=rare-earth-walks"
-  year: "2023"
+  years: ["2023"]
 
 images:
   - image:

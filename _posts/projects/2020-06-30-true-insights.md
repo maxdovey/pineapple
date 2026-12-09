@@ -16,7 +16,7 @@ project:
 agency:
   title: "Futherfield & University College London (UCL) as part of 'Glass Houses'"
   url: "https://www.furtherfield.org/join-the-fictional-focus-group/"
-  year: "2020"
+  years: ["2020"]
 
 images:
   - image:

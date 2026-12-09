@@ -94,6 +94,21 @@
 		display: inline-block;
 		margin: 1rem 0 .5rem;
 	}
+
+	.tags,
+	.years {
+		display: flex;
+
+		a {
+			margin-bottom: 0 !important;
+			margin-right: 0.5rem;
+			font-size: 1rem;
+
+			&:hover {
+				opacity: 0.6 !important;
+			}
+		}
+	}
 }
 
 .project {

@@ -23,9 +23,14 @@ permalink: /tags/
             <h2>{{ post.meta.keywords }}</h2>
         </a>
         <ul class="tag-items">
-            {% for tagItem in post.tags %}
-                <li><a href="/tags#{{ tagItem }}" class="tag-item__link capital-case">{{ tagItem }}</a></li>
-            {% endfor %}
+        {% for tagItem in post.tags %}
+            <li><a href="/tags#{{ tagItem }}" class="tag-item__link capital-case">{{ tagItem }}</a></li>
+        {% endfor %}
+        </ul>
+        <ul class="year-items">
+        {% for yearItem in post.agency.years %}
+            <li><a href="/years#{{ yearItem }}" class="year-item__link">{{ yearItem }}</a></li>
+        {% endfor %}
         </ul>
     </li>
     {% endfor %}

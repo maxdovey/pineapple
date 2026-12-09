@@ -31,6 +31,20 @@
 								<h3>{{ item.project.title }}</h3>
 								<h2> {{ item.meta.keywords }}</h2>
 							</a>
+							{% if item.tags.size > 0 %}
+								<div class="tags"> 
+									{% for tag in item.tags %}
+										<a href="/tags#{{ tag }}">{{ tag }}</a>
+									{% endfor %}
+								</div>
+							{% endif %}
+							{% if item.agency.years.size > 0 %}
+								<div class="years">
+									{% for year in item.agency.years %}
+										<a href="/years/#{{year}}">{{ year }}</a>
+									{% endfor %}
+								</div>
+							{% endif %}
 						</li>
 					{% endfor %}
 				</ul>
