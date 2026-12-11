@@ -5,33 +5,41 @@
 
         @media (min-width: $breakpoint-medium) {
             width: calc(50% - 1rem);
-            float: left;
+            display: flex;
 
-            &:first-of-type {                
+            &:has( ~ img) {
+                display: inline-flex;
                 padding-right: 0.5rem;
             }
 
-            & ~ img {
+            ~ img {
+                display: inline-flex;
                 padding-left: 0.5rem;
             }
 	    }
-
-        &:not(:has(~ img)) {
-            float: none;
-        }
     }
 
     &__container {
-        @media (min-width: $breakpoint-medium) {
+        font-size: 1rem;
+
+        @media (min-width: $breakpoint-large) {
             max-width: 80%;
         }
     }
 
     &__content {
-        font-size: 1rem;
+        display: flex;
+        flex-direction: column;
     }
     
     .project-meta {
         margin: 2rem 0 0;
+    }
+
+    .tags,
+    .years {
+        .h2 {
+            margin-bottom: 0.25rem;
+        }
     }
 }

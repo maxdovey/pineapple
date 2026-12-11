@@ -1,0 +1,8 @@
+.footer {
+	background: var(--background-accent-color);
+	padding: 3rem 0 0;
+		
+	@media (min-width: $breakpoint-medium) {
+		padding: 3rem 0 4rem;
+	}
+}

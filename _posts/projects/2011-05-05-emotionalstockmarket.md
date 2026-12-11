@@ -2,7 +2,7 @@
 layout: project
 permalink: /:title/
 category: projects
-tags: ["social media"]
+tags: ["social-media"]
 
 meta:
   keywords: "Social Media Stock Market"

@@ -34,7 +34,7 @@
 							{% if item.tags.size > 0 %}
 								<div class="tags"> 
 									{% for tag in item.tags %}
-										<a href="/tags#{{ tag }}">{{ tag }}</a>
+										<a href="/tags#{{ tag | downcase }}">{{ tag }}</a>
 									{% endfor %}
 								</div>
 							{% endif %}

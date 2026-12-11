@@ -24,7 +24,7 @@ permalink: /tags/
         </a>
         <ul class="tag-items">
         {% for tagItem in post.tags %}
-            <li><a href="/tags#{{ tagItem }}" class="tag-item__link capital-case">{{ tagItem }}</a></li>
+            <li><a href="/tags#{{ tagItem | downcase }}" class="tag-item__link capital-case">{{ tagItem }}</a></li>
         {% endfor %}
         </ul>
         <ul class="year-items">

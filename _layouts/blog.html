@@ -16,8 +16,12 @@
 				<div class="project-meta">
 					<span class="h2">Article</span>
 					<p>{{ page.project.article }}</p>
+					<span class="h2">Publication date</span>
+					<p>{{ page.project.publication_date | date: "%-d %B %Y" }}</p>
 					<span class="h2">Press</span>
 					<p><a href="{{ page.agency.url}}">{{ page.agency.title }}</a></p>
+					{% include page-tags.html %}
+					{% include years.html %}
 				</div>
 				<div class="blog__content">
 					{{content}}					
