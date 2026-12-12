@@ -24,7 +24,11 @@
 				<article>
 					<p class="h2">Project Title</p>
 					<h1>
-						<a href="{{ page.project.url }}" target="_blank" title="{{ page.project.title }}" rel="nofollow">{{ page.project.title }}</a>
+						{% if page.project.url %}
+							<a href="{{ page.project.url }}" target="_blank" title="{{ page.project.title }}" rel="nofollow">{{ page.project.title }}</a>
+						{% else %}
+							{{ page.project.title }}
+						{% endif %}
 					</h1>
 					<span class="h2">Description</span>
 					{{ page.content }}

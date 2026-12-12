@@ -10,7 +10,6 @@ meta:
 project:
   title: "Rare Earth Walks"
   type: "project"
-  url: "/rare-earth-walks/"
   logo: "/assets/images/projects/rare-earth-walks/rareearth_thumb.png"
   tech: "Guided walks & workshop"
 

@@ -1,6 +1,7 @@
 .blog {
     img {
         width: 100%;
+        height: 100%;
         margin: 2rem 0;
 
         @media (min-width: $breakpoint-medium) {
@@ -17,6 +18,27 @@
                 padding-left: 0.5rem;
             }
 	    }
+    }
+
+    .image-alt-tag {
+        position: relative;
+        top: -1.75rem;
+        font-size: 0.9rem;
+
+        @media (min-width: $breakpoint-medium) {
+            width: calc(50% - 1rem);
+            display: flex;
+        }
+
+        &:has( ~ .image-alt-tag) {
+            display: inline-flex;
+            padding-right: 0.5rem;
+        }
+
+        ~ .image-alt-tag {
+            display: inline-flex;
+            padding-left: 0.5rem;
+        }
     }
 
     &__container {
@@ -36,10 +58,28 @@
         margin: 2rem 0 0;
     }
 
+    &__image-block {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
     .tags,
-    .years {
+    .years,
+    .collaborators {
         .h2 {
             margin-bottom: 0.25rem;
+        }
+    }
+
+    .collaborators {
+        margin-bottom: 1rem;
+
+        ul {
+            display: flex;
+        }
+
+        li {
+            margin-right: 0.5rem;
         }
     }
 }

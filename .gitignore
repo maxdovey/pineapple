@@ -3,6 +3,7 @@
 
 # LH docs
 docs/lh-hours.md
+docs/md*
 
 /* jekyll files */
 _site

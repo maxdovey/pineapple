@@ -13,6 +13,7 @@ project:
   article: "This is the description"
   url: ""
   logo: "/assets/images/blog/royal-jelly.jpg"
+  collaborators: ["Susan Derges", "Portia Winters"]
 
 agency:
   title: "Media link title"
