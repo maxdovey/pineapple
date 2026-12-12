@@ -138,10 +138,10 @@
 
 	.container {
 		max-width: 100%;
-		padding: 0;
 
 		@media (min-width: $breakpoint-medium) {
 			margin: 21rem 0 0;
+			padding: 0;
 		}
 	}
 
@@ -235,130 +235,130 @@
 	.years {
 		margin-bottom: 1rem;
 	}
-}
 
-.project-navigation {
-	display: none;
-	background: rgba(255, 255, 255, 0.3);
-	padding: 5rem 0;
+	&-navigation {
+		display: none;
+		background: rgba(255, 255, 255, 0.3);
+		padding: 5rem 0;
 
-	a {
-		color: $color-white;
-		display: inline-block;
+		a {
+			color: $color-white;
+			display: inline-block;
 
-		&:hover {
-			h2:after {
-				visibility: visible;
-				-webkit-transform: scaleX(1);
-				transform: scaleX(1);
+			&:hover {
+				h2:after {
+					visibility: visible;
+					-webkit-transform: scaleX(1);
+					transform: scaleX(1);
+				}
+
+				&.prev {
+					span {
+						left: 7px;
+					}
+				}
+
+				span {
+					&:after {
+						left: 7px;
+					}
+
+					&:before {
+						left: -7px;
+					}
+				}
+			}
+
+			&:nth-of-type(1),
+			&:nth-of-type(2) {
+				display: table;
+				margin: 0 auto;
+				text-align: center;
+
+				@media (min-width: $breakpoint-xsmall) {
+					display: inline-block;
+					margin: 0;
+					text-align: left;
+				}
+			}
+
+			&:nth-of-type(1) {
+				@media (min-width: $breakpoint-xsmall) {
+					float: left;
+				}
+			}
+
+			&:nth-of-type(2) {
+				margin-top: 3rem;
+
+				@media (min-width: $breakpoint-xsmall) {
+					float: right;
+					margin-top: 0;
+				}
+			}
+
+			&.next {
+				span {
+					display: block;
+					margin: 0;
+
+					&:after {
+						content: "\02192";
+					}
+				}
 			}
 
 			&.prev {
 				span {
-					left: 7px;
-				}
-			}
+					display: block;
+					position: relative;
+					margin: 0;
+					left: 0;
+					-webkit-transition: all .3s ease-in-out 0s;
+					transition: all .3s ease-in-out 0s;
 
-			span {
-				&:after {
-					left: 7px;
-				}
-
-				&:before {
-					left: -7px;
-				}
-			}
-		}
-
-		&:nth-of-type(1),
-		&:nth-of-type(2) {
-			display: table;
-			margin: 0 auto;
-			text-align: center;
-
-			@media (min-width: $breakpoint-xsmall) {
-				display: inline-block;
-				margin: 0;
-				text-align: left;
-			}
-		}
-
-		&:nth-of-type(1) {
-			@media (min-width: $breakpoint-xsmall) {
-				float: left;
-			}
-		}
-
-		&:nth-of-type(2) {
-			margin-top: 3rem;
-
-			@media (min-width: $breakpoint-xsmall) {
-				float: right;
-				margin-top: 0;
-			}
-		}
-
-		&.next {
-			span {
-				display: block;
-				margin: 0;
-
-				&:after {
-					content: "\02192";
+					&:before {
+						content: "\02190";
+					}
 				}
 			}
 		}
 
-		&.prev {
-			span {
-				display: block;
+		span {
+			&:after,
+			&:before {
 				position: relative;
-				margin: 0;
 				left: 0;
 				-webkit-transition: all .3s ease-in-out 0s;
 				transition: all .3s ease-in-out 0s;
-
-				&:before {
-					content: "\02190";
-				}
 			}
 		}
-	}
 
-	span {
-		&:after,
-		&:before {
+		h2 {
+			display: inline-block;
+			font-size: 1.2rem;
 			position: relative;
-			left: 0;
-			-webkit-transition: all .3s ease-in-out 0s;
-			transition: all .3s ease-in-out 0s;
-		}
-	}
+			margin: 0;
+			letter-spacing: initial;
 
-	h2 {
-		display: inline-block;
-		font-size: 1.2rem;
-		position: relative;
-		margin: 0;
-		letter-spacing: initial;
+			@media (min-width: $breakpoint-medium) {
+				font-size: 1.5rem;
+			}
 
-		@media (min-width: $breakpoint-medium) {
-			font-size: 1.5rem;
-		}
-
-		&:after {
-			content: "";
-			position: absolute;
-			width: 100%;
-			height: 1px;
-			bottom: -4px;
-			left: 0;
-			background-color: var(--underline-colour);
-			visibility: hidden;
-			-webkit-transform: scaleX(0);
-			transform: scaleX(0);
-			-webkit-transition: all .3s ease-in-out 0s;
-			transition: all .3s ease-in-out 0s;
+			&:after {
+				content: "";
+				position: absolute;
+				width: 100%;
+				height: 1px;
+				bottom: -4px;
+				left: 0;
+				background-color: var(--underline-colour);
+				visibility: hidden;
+				-webkit-transform: scaleX(0);
+				transform: scaleX(0);
+				-webkit-transition: all .3s ease-in-out 0s;
+				transition: all .3s ease-in-out 0s;
+			}
 		}
 	}
 }
