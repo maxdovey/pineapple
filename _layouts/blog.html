@@ -13,26 +13,26 @@
 		<div class="container static">
 			<div class="blog__container">
 				<h1>{{ page.title }}</h1>
-				<div class="project-meta">
-					<span class="h2">Article</span>
-					<p>{{ page.project.article }}</p>
-					<span class="h2">Publication date</span>
-					<p>{{ page.project.publication_date | date: "%-d %B %Y" }}</p>
-					{% if page.project.collaborators.size > 0 %}
-						<div class="collaborators"> 
-							<p class="h2">Collaborators</p>
-							<ul>
-								{% for collaborator in page.project.collaborators %}
-									<li>{{ collaborator }}</li>
-								{% endfor %}
-							</ul>
+				<details class="project-meta">
+					<summary>Information</summary>
+					<div class="col-wrapper">
+						<div class="col-6">
+							{% if page.project.publication_date %}
+								<span class="h2">Publication date</span>
+								<p>{{ page.project.publication_date | date: "%-d %B %Y" }}</p>
+							{% endif %}
+							{% include collaborators.html %}
+							{% if page.agency.title %}
+								<span class="h2">External</span>
+								<p><a href="{{ page.agency.url}}">{{ page.agency.title }}</a></p>
+							{% endif %}
 						</div>
-					{% endif %}
-					<span class="h2">Press</span>
-					<p><a href="{{ page.agency.url}}">{{ page.agency.title }}</a></p>
-					{% include page-tags.html %}
-					{% include years.html %}
-				</div>
+						<div class="col-6">
+							{% include page-tags.html %}
+							{% include years.html %}
+						</div>
+					</div>
+				</details>
 				<div class="blog__content">
 					{{content}}					
 				</div>

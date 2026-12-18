@@ -1,0 +1,40 @@
+body {
+	&.collaborators {
+		.projects-list {
+			li {
+				transition: opacity 2s, display 2s allow-discrete;
+			}
+		}
+	}
+}
+
+@starting-style {
+	.projects-list li { 
+		opacity: 0;
+	}
+}
+
+
+.collaborator {
+	&-items {
+		display: flex;
+		flex-wrap: wrap;
+
+		li {
+			margin-bottom: 0 !important;
+			margin-right: 0.5rem;
+		}
+
+		a {
+			font-size: 1rem;
+
+			&:hover {
+				opacity: 0.6 !important;
+			}
+		}
+	}
+
+	&-name {
+		text-transform: capitalize;
+	}
+}

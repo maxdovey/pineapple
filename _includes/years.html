@@ -1,5 +1,5 @@
 {% if page.agency.years.size > 0 %}
-    <div class="years"> 
+    <div class="years comma-separated"> 
         <p class="h2">Years</p>
         {% for year in page.agency.years %}
             <a href="/years/#{{year}}">{{ year }}</a>

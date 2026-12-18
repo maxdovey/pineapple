@@ -6,6 +6,11 @@
     display: none;
 }
 
+[class^="col-"] {
+    display: flex;
+    flex-direction: column;
+}
+
 @media (min-width: $breakpoint-medium) {
     .mobile-only {
         display: none;
@@ -13,5 +18,16 @@
 
     .desktop-only {
         display: block;
+    }
+
+    .col {
+        &-wrapper {
+            flex-direction: row;
+        }
+        
+        &-6 {
+            max-width: 50%;
+            flex: 0 0 50%;
+        }
     }
 }

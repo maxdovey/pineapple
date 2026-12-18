@@ -1,5 +1,22 @@
+body {
+	&.years {
+		.projects-list {
+			li {
+				transition: opacity 2s, display 2s allow-discrete;
+			}
+		}
+	}
+}
+
+@starting-style {
+	.projects-list li { 
+		opacity: 0;
+	}
+}
+
 .year-items {
 	display: flex;
+	flex-wrap: wrap;
 
 	li {
 		margin-bottom: 0 !important;

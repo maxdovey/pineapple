@@ -2,6 +2,7 @@
 layout: project
 permalink: /:title/
 category: production
+tags: ["public", "jekyll"]
 
 meta:
   keywords: "Live Action Role Play in Interspecies politics"
@@ -16,7 +17,7 @@ project:
 agency:
   title: "Futherfield"
   url: "https://treaty.finsburypark.live/"
-  years: ["2020", "2022"]
+  years: ["2020", "2022", "2023"]
 
 images:
   - image:

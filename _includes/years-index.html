@@ -1,0 +1,7 @@
+{% if item.agency.years.size > 0 %}
+    <div class="years comma-separated">
+        {% for year in item.agency.years %}
+            <a href="/years/#{{year}}">{{ year }}</a>
+        {% endfor %}
+    </div>
+{% endif %}

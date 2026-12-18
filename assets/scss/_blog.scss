@@ -56,6 +56,10 @@
     
     .project-meta {
         margin: 2rem 0 0;
+
+        p {
+            margin-bottom: 0;
+        }
     }
 
     &__image-block {
@@ -63,23 +67,7 @@
         flex-wrap: wrap;
     }
 
-    .tags,
-    .years,
-    .collaborators {
-        .h2 {
-            margin-bottom: 0.25rem;
-        }
-    }
-
-    .collaborators {
-        margin-bottom: 1rem;
-
-        ul {
-            display: flex;
-        }
-
-        li {
-            margin-right: 0.5rem;
-        }
+    .h2 {
+        margin: 1rem 0 0;
     }
 }

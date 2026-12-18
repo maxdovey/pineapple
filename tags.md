@@ -37,5 +37,5 @@ permalink: /tags/
 {% endfor %}
 </ul>
 
-  <script type="text/javascript" src="/assets/scripts/tags.js"></script>
+  <script type="module" src="{{ '/assets/scripts/tags.js' | prepend: site.baseurl }}"></script>
 </body>

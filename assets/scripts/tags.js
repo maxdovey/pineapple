@@ -71,5 +71,4 @@ document.addEventListener('DOMContentLoaded', () => {
         updateItemVisibility = true;
         appendItems(uniqueElements);
     }
-
 });

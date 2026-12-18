@@ -33,6 +33,6 @@ permalink: /years/
     {% endfor %}
 </ul>
 
-<script type="text/javascript" src="/assets/scripts/years.js"></script>
+<script type="text/javascript" src="{{ '/assets/scripts/years.js' | prepend: site.baseurl }}"></script>
 
 </body>

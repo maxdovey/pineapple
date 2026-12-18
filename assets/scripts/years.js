@@ -37,7 +37,6 @@ document.addEventListener('DOMContentLoaded', () => {
         const years = item.querySelectorAll('.year-items a');
         [...years].map(subItem => {
             const text = subItem.textContent.toLowerCase();
-            console.log(text.includes(yearName));
             if (text.includes(yearName)) {
                 item.classList.remove(hiddenClass);
             }
@@ -72,5 +71,4 @@ document.addEventListener('DOMContentLoaded', () => {
         updateItemVisibility = true;
         appendItems(uniqueElements);
     }
-
 });

@@ -26,10 +26,11 @@
 								<div class="img-wrapper">
 									<img src="{{ item.project.logo | prepend: site.baseurl }}" alt="{{ item.project.title }}" />
 								</div>
-								<span class="h2">{{ item.project.type }}</span>
 								<h3>{{ item.project.title }}</h3>
-								<h2> {{ item.meta.keywords }}</h2>
+								<h2>{{ item.meta.keywords }}</h2>
 							</a>
+							{% include page-tags-index.html %}
+							{% include years-index.html %}
 						</li>
 					{% endfor %}
 				</ul>

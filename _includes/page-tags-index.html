@@ -1,0 +1,7 @@
+{% if item.tags.size > 0 %}
+    <div class="tags comma-separated"> 
+        {% for tag in item.tags %}
+            <a href="/tags#{{ tag | downcase }}">{{ tag }}</a>
+        {% endfor %}
+    </div>
+{% endif %}

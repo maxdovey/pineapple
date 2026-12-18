@@ -1,0 +1,44 @@
+details {
+    position: relative;
+
+    summary {
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+
+        &::marker {
+            content: '';
+        }
+
+        &::before {
+            content: '+';
+            position: relative;
+            left: 0;
+            top: -1.1rem;
+            font-weight: 100;
+            font-style: normal;
+            font-size: 2.2rem;
+            margin-right: 0.5rem;
+            height: 1.4rem;
+            width: 1.4rem;
+        }
+    }
+
+    &[open] {
+        summary {
+            &::before {
+                content: '-';
+            }
+        }
+    }
+}
+
+::details-content {
+    transition: height $animation-speed-fast $animation-ease-default, content-visibility $animation-speed-fast $animation-ease-default allow-discrete;
+    height: 0;
+    overflow: clip;
+}
+
+[open]::details-content {
+    height: auto;
+}

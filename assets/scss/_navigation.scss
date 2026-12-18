@@ -68,7 +68,6 @@ $navigation: '.navigation';
             }
 
 			~ #nav-header {
-				
 				@supports (width: calc-size(auto, size)) {
 					height: calc-size(auto, size);
 				}

@@ -1,0 +1,8 @@
+{% if page.project.collaborators.size > 0 %}
+    <div class="collaborators comma-separated"> 
+        <p class="h2">Collaborators</p>
+            {% for collaborator in page.project.collaborators %}
+                <a href="/collaborators/#{{ collaborator | slugify }}">{{ collaborator }}</a>
+            {% endfor %}
+    </div>
+{% endif %}

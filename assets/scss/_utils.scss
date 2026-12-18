@@ -5,3 +5,21 @@
 .capital-case {
     text-transform: capitalize;
 }
+
+.comma-separated {
+    li {
+        &:has(+ li) {
+            a:after {
+                content: ', ';
+            }
+        }
+    }
+
+    a {
+        &:has(+ a) {
+            &:after {
+                content: ', ';
+            }
+        }
+    }
+}

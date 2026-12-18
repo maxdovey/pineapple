@@ -1,5 +1,5 @@
 {% if page.tags.size > 0 %}
-    <div class="tags"> 
+    <div class="tags comma-separated"> 
         <p class="h2">Tags</p>
         {% for tag in page.tags %}
             <a href="/tags#{{ tag | downcase }}">{{ tag }}</a>
